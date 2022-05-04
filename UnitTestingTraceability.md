@@ -1,1 +1,1 @@
-try 1
+[testing adding product](https://github.com/SadnaOrg/Sadna/blob/main/Project/Tests/BusinessLayer/Users/UserTest.java#L27)
